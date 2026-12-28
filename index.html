@@ -2,9 +2,9 @@
 <html lang="en"><head><meta charset="utf-8">
 <title>Yujin Han</title>
 <meta name="description" content="Yujin Han, research intern at KAIST. Video, 4D scenes and world models.">
-<link rel="icon" href="assets/home/icon-32.png" sizes="32x32" type="image/png">
-<link rel="icon" href="assets/home/icon.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="assets/home/icon-180.png">
+<link rel="icon" href="assets/home/icon-32.png?v=2" sizes="32x32" type="image/png">
+<link rel="icon" href="assets/home/icon.svg?v=2" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/home/icon-180.png?v=2">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;700&family=Gabarito:wght@600;700&family=Gowun+Dodum&display=swap">
 <style>
@@ -31,7 +31,7 @@ mark{color:inherit;font-weight:700;background:linear-gradient(transparent 64%,li
 .links{list-style:none;padding:0;margin-top:14px;display:flex;flex-wrap:wrap;gap:0 24px}.links a{display:inline-flex;align-items:center;min-height:44px;font-weight:500}
 @media(max-width:620px){.me{grid-template-columns:1fr;gap:18px}.me img{width:190px;border-radius:999px 999px 20px 20px}}
 </style>
-<header id="about"><div class="in"><nav><a href="#shots">Path</a><a href="#papers">Publications</a><a href="#time">Timeline</a><button id="sky" aria-label="Switch to dark mode"><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.6" fill="currentColor"/><path d="M12 1.8v3M12 19.2v3M1.8 12h3M19.2 12h3M4.8 4.8l2.1 2.1M17.1 17.1l2.1 2.1M19.2 4.8l-2.1 2.1M6.9 17.1l-2.1 2.1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.6A9 9 0 0 1 9.4 3.5a9 9 0 1 0 11.1 11.1Z" fill="currentColor"/></svg></button></nav>
+<header id="about"><div class="in"><nav><a href="#shots">Research</a><a href="#papers">Publications</a><a href="#time">Timeline</a><button id="sky" aria-label="Switch to dark mode"><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.6" fill="currentColor"/><path d="M12 1.8v3M12 19.2v3M1.8 12h3M19.2 12h3M4.8 4.8l2.1 2.1M17.1 17.1l2.1 2.1M19.2 4.8l-2.1 2.1M6.9 17.1l-2.1 2.1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.6A9 9 0 0 1 9.4 3.5a9 9 0 1 0 11.1 11.1Z" fill="currentColor"/></svg></button></nav>
 <script>try{const t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch{}</script>
 <div class="me"><img src="assets/home/yujin.jpg" alt="Portrait of Yujin Han"><div><h1>Yujin Han<span lang="ko">한유진</span></h1><p class="role">Research intern at KAIST, master’s student from 2027</p>
 <p class="bio">I want to build models that create <mark>moving worlds</mark>, from video to 4D scenes and world models. I started with real-world video and studied how people judge what they see. I am drawn to work where art and technology meet.</p>
@@ -59,7 +59,7 @@ section{padding-block:clamp(44px,6vw,76px)}
 @media(max-width:760px){.stage{height:78vw}#row{display:flex;overflow-x:auto;scroll-snap-type:x proximity;padding:4px 4px 8px;margin-inline:-4px}#row button{flex:0 0 116px;scroll-snap-align:start}}
 </style>
 <section id="shots"><div class="in"><div class="hd"><h2>From real-world footage to generated worlds</h2><p>Pick a camera on the path. From where it stands, the scattered points turn into a paper.</p></div>
-<div class="stage"><canvas id="gl" role="img" aria-label="A 3D space with seven small film cameras along a rising path, all looking at a cloud of soft points"></canvas><button id="all" hidden>Whole path</button></div>
+<div class="stage"><canvas id="gl" role="img" aria-label="A 3D space with seven small film cameras along a rising path, all looking at a cloud of soft points"></canvas><button id="all" hidden>Overview</button></div>
 <div id="row"></div><div id="cap" aria-live="polite"></div></div></section>
 
 <section id="papers"><div class="in"><h2>Publications</h2><div id="list"></div><p class="sk">The ICCV Workshops picture is Figure 1 of that paper. The other drawings sketch each paper’s idea.</p></div></section>
